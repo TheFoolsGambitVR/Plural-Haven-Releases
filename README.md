@@ -1,6 +1,6 @@
 # Plural Haven
 
-A local workspace for your system. Keep profiles together, track who’s fronting and leave journal entries for each other. Use the local workspace without an account. Cloud features are restricted to the owner.
+A local workspace for your system. Keep profiles together, track who’s fronting and leave journal entries for each other. Choose Create account, enter your email and password, then open the confirmation link on the same device while the app is waiting. Choose a permanent username after confirming. Each system has separate records. Optional encrypted sync starts off. Friend requests use usernames. Only explicitly reviewed cards are shared through the friends-only registry.
 
 **[Website and setup guide](https://thefoolsgambitvr.github.io/Plural-Haven-Releases/)** · [Windows x64 installer](https://github.com/TheFoolsGambitVR/Plural-Haven-Releases/releases/latest/download/PluralHavenSetup.exe) · [Android APK](https://github.com/TheFoolsGambitVR/Plural-Haven-Releases/releases/latest/download/PluralHaven.apk)
 
