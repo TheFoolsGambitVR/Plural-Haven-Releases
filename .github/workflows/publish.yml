@@ -1,0 +1,22 @@
+name: Publish downloads
+on:
+  push:
+    branches: ['incoming/*']
+permissions:
+  contents: write
+concurrency:
+  group: public-downloads
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event.created && !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify both packages and promote one complete release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/publish.py

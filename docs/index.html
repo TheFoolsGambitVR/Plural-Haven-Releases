@@ -16,7 +16,7 @@
 <div class="buttons">
 <a href="https://github.com/TheFoolsGambitVR/Plural-Haven-Releases/releases/latest/download/PluralHavenSetup.exe" download><svg viewBox="0 0 20 20"><path d="M0 3L9 1.8V9H0ZM10 1.6L20 0V9H10ZM0 10H9V18L0 16.7ZM10 10H20V20L10 18.3Z"/></svg>Windows x64</a>
 <a href="https://github.com/TheFoolsGambitVR/Plural-Haven-Releases/releases/latest/download/PluralHaven.apk" download><svg viewBox="0 0 20 20"><path d="M0 16Q0 10 5 7L3 3L4 2.5L6 6.5Q10 5 14 6.5L16 2.5L17 3L15 7Q20 10 20 16Z"/><g fill="#1c393d"><circle cx="5.5" cy="12" r="1"/><circle cx="14.5" cy="12" r="1"/></g></svg>Android APK</a></div>
-<small id="version">Alpha 0.41.0 · Free download</small></div>
+<small id="version">Latest release · Free download</small></div>
 <svg class="scene" viewBox="0 0 500 460" aria-hidden="true">
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#183349"/><stop offset=".46" stop-color="#619897"/><stop offset=".7" stop-color="#ffce9a"/></linearGradient>
@@ -42,13 +42,13 @@
 <div><h3>Android</h3><ol><li>Download <strong>PluralHaven.apk</strong> on your device and open it from Downloads.</li><li>If prompted, allow your browser or file manager to install apps from this source.</li><li>Tap Install, then Open. Turn off the temporary permission afterwards.</li></ol></div></div>
 <h3>Open Settings → Switch profile</h3><p>Choose <strong>Create account</strong>, enter your email and password, then open the confirmation link on the same device while the app is waiting. Choose a permanent username after confirming.</p><p>Sign-in requires a connection. You can add a four-digit PIN for new sessions or enable an authenticator. Keep the PIN safe. Resetting your password leaves the PIN in place.</p><p>Device sync starts off. Save an encrypted backup outside the app and keep its recovery key separately.</p></section>
 <section id="friends"><h2>Share with friends</h2><div class="row"><div><h3>Connect by username</h3><p>Open Friends → Public Alter Registry. Send a request using the exact username. Accepting a request shares no profiles. Your email stays private.</p></div><div><h3>Choose what they see</h3><p>Create a custom role in Friends. Use Friend roles on an alter’s profile to select the role and fields. In Public Alter Registry, choose Assign roles for the friend. Matching roles share automatically, even after you close the app. Remove roles to revoke their access. Each custom role has an Include Dormant alters option, off by default. Private profiles stay hidden.</p></div></div><p>Shared fields are stored on the server. Updated cards come from the device where you assigned the friend’s roles. Offline edits take effect once synced. Friends see when the registry was last updated and can copy what they see.</p></section>
-<section id="news"><h2>What’s new</h2><ul id="notes"><li>View shared alters even when your friend has closed the app.</li><li>Assign matching roles to friends and alters for automatic access.</li><li>Choose which roles can include selected Dormant alters.</li></ul>
+<section id="news"><h2>What’s new</h2><ul id="notes"><li>See the latest release notes below for changes to both downloads.</li></ul>
 <p>Use Settings → Updates. For a manual update, verify a backup, close the app and choose the existing installation folder on Windows. If Android reports a signature conflict, keep your existing installation until your backup is safe.</p>
 <a href="https://github.com/TheFoolsGambitVR/Plural-Haven-Releases/releases/latest">Release notes and SHA-256 checksums ↗</a></section>
 </main><footer>Plural Haven <a href="#">Back to downloads ↑</a></footer>
 <script>
 async function latest(){
- const response=await fetch('https://api.github.com/repos/TheFoolsGambitVR/Plural-Haven-Releases/releases/latest',{credentials:'omit'})
+ const response=await fetch('https://api.github.com/repos/TheFoolsGambitVR/Plural-Haven-Releases/releases/latest',{credentials:'omit',cache:'no-store'})
  if(!response.ok)return
  const {name,assets,body}=await response.json()
  const sizes=['PluralHavenSetup.exe','PluralHaven.apk'].map(file=> (assets.find(a=>a.name===file).size/1048576).toFixed(1)+' MB')
