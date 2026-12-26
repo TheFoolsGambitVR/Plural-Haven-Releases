@@ -1,6 +1,6 @@
 # Plural Haven
 
-A local workspace for your system. Keep profiles together, track who’s fronting and leave journal entries for each other. Choose Create account, enter your email and password, then open the confirmation link on the same device while the app is waiting. Choose a permanent username after confirming. Each system has separate records. Optional encrypted sync starts off. Friend requests use usernames. Friends see profiles and fields granted by matching roles.
+A local workspace for your system. Keep profiles together, track who’s fronting and leave journal entries for each other. Open Plural Haven and choose Create account. Enter your email and password, then type the six-digit code from your email into the app. You can also choose Continue with Google. Choose your account name when prompted. If you already have an account, choose Sign in. Each system has separate records. Optional encrypted sync starts off. Your account name is used for friend requests. Your account photo, pronouns and bio start private. You can share them with all accepted friends. Alter profiles use separate role permissions. Friends see profiles and fields granted by matching roles.
 
 Create a custom role in Friends. Use Friend roles on an alter’s profile to select the role and fields. In Public Alter Registry, choose Assign roles for the friend. Matching roles share automatically, even after you close the app. Remove roles to revoke their access. Each custom role has an Include Dormant alters option, off by default. Private profiles stay hidden. Updated cards come from the device where you assigned the friend’s roles. Offline edits take effect once synced. Friends see when the registry was last updated and can copy what they see.
 
@@ -10,6 +10,10 @@ Create a custom role in Friends. Use Friend roles on an alter’s profile to sel
 
 - Windows — Run PluralHavenSetup.exe, then open Plural Haven from Start. Windows may show an unknown publisher warning because the installer is unsigned.
 - Android — Open PluralHaven.apk and confirm installation. If prompted, allow installs from your browser temporarily, then turn the permission off.
+
+The server stores your account profile separately from encrypted workspace backups. Unsaved profile drafts stay on this device. Clear them in Settings.
+
+If a privacy update is pending, friends may still see previously shared details. Reconnect and choose Retry. Open profiles and registries recheck access every 10 seconds.
 
 ## Updates
 
