@@ -1,6 +1,8 @@
 # Plural Haven
 
-A local workspace for your system. Keep profiles together, track who’s fronting and leave journal entries for each other. Choose Create account, enter your email and password, then open the confirmation link on the same device while the app is waiting. Choose a permanent username after confirming. Each system has separate records. Optional encrypted sync starts off. Friend requests use usernames. Only explicitly reviewed cards are shared through the friends-only registry.
+A local workspace for your system. Keep profiles together, track who’s fronting and leave journal entries for each other. Choose Create account, enter your email and password, then open the confirmation link on the same device while the app is waiting. Choose a permanent username after confirming. Each system has separate records. Optional encrypted sync starts off. Friend requests use usernames. Friends see profiles and fields granted by matching roles.
+
+Create a custom role in Friends. Use Friend roles on an alter’s profile to select the role and fields. In Public Alter Registry, choose Assign roles for the friend. Matching roles share automatically, even after you close the app. Remove roles to revoke their access. Each custom role has an Include Dormant alters option, off by default. Private profiles stay hidden. Updated cards come from the device where you assigned the friend’s roles. Offline edits take effect once synced. Friends see when the registry was last updated and can copy what they see.
 
 **[Website and setup guide](https://thefoolsgambitvr.github.io/Plural-Haven-Releases/)** · [Windows x64 installer](https://github.com/TheFoolsGambitVR/Plural-Haven-Releases/releases/latest/download/PluralHavenSetup.exe) · [Android APK](https://github.com/TheFoolsGambitVR/Plural-Haven-Releases/releases/latest/download/PluralHaven.apk)
 
