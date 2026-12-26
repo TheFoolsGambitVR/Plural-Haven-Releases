@@ -13,6 +13,11 @@ Create a custom role in Friends. Use Friend roles on an alter’s profile to sel
 
 ## Updates
 
+Starting with 0.42.0, Plural Haven checks for updates after sign-in and every four hours while active. Open **Settings → Updates** to check manually. You can change automatic update preferences in Settings.
+
+- **Windows** installs a verified update when you close Plural Haven. Open it as usual to start the new version.
+- **Android** waits until you return Home and gives you 30 seconds to choose Later. If prompted, allow installs from Plural Haven and return to the app. Some devices require confirmation for each update.
+
 Save and verify an encrypted backup outside the app before updating. Keep your recovery key separately. Close the app and install the latest version over your existing copy. If Android reports a signature conflict, keep your current installation until you have verified your backup.
 
 [Release notes and SHA-256 checksums](https://github.com/TheFoolsGambitVR/Plural-Haven-Releases/releases/latest)
